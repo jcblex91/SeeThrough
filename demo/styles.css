@@ -1,0 +1,33 @@
+/* Basic reset */
+* { box-sizing: border-box; }
+body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin: 0; color: #222; background: #f3f4f6; }
+header { padding: 1.5rem; text-align: center; background: #fff; box-shadow: 0 1px 2px rgba(0,0,0,0.05); }
+.tile-grid { display: grid; gap: 1rem; padding: 1rem; max-width: 1200px; margin: 2rem auto; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.tile { background: linear-gradient(135deg,#fff,#f9fafb); border-radius: 10px; padding: 0.5rem; cursor: pointer; box-shadow: 0 1px 6px rgba(0,0,0,0.06); transition: transform 250ms ease, box-shadow 250ms ease; position: relative; overflow: hidden; min-height: 140px; display: flex; align-items: stretch; }
+.tile:focus { outline: 3px solid #60a5fa; outline-offset: 2px; }
+.tile[aria-pressed="true"] { transform: scale(1.02); box-shadow: 0 9px 30px rgba(0,0,0,0.12); z-index: 40; }
+.tile-inner { display: grid; grid-template-rows: auto 1fr; width: 100%; }
+.tile .tile-content { padding: 12px; }
+.tile .tile-content h2 { margin: 0 0 6px 0; font-size: 1.2rem; }
+.tile .tile-content p { margin: 0; color: #6b7280; }
+.poll { padding: 12px; border-top: 1px dashed #e5e7eb; background: #fff; display: none; }
+.tile[aria-pressed="true"] .poll { display: block; }
+.vote-button { background: #111827; color: #fff; border: none; padding: 8px 12px; border-radius: 6px; margin-top: 8px; cursor: pointer; }
+.vote-button[disabled] { opacity: 0.6; cursor: default; }
+.results { margin-top: 10px; display: none; }
+.results[aria-hidden="false"] { display: block; }
+.result { color: #1f2937; font-weight: 600; }
+
+/* Animated enlarge effect - make the clicked tile appear centered and larger */
+.tile.enlarged { transform: scale(1.06); box-shadow: 0 12px 50px rgba(0,0,0,0.2); border-radius: 12px; }
+
+/* For larger screens, show grid 4 columns */
+@media (min-width: 900px) { .tile-grid { grid-template-columns: repeat(4, 1fr); } }
+
+/* Small screen polish */
+@media (max-width: 480px) { .tile { min-height: 120px; } }
+
+/* Accessibility and focus */
+.tile .poll form { display: grid; gap: 8px; }
+.tile fieldset { border: none; padding: 0; }
+.tile legend { font-weight: 600; margin-bottom: 6px; }

@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tile Polls</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Choose a Tile & Vote</h1>
+    <p>Click any tile to enlarge and open its poll.</p>
+  </header>
+
+  <main class="tile-grid" id="tileGrid" aria-live="polite">
+    <!-- 8 tiles -->
+    <div class="tile" data-id="1" tabindex="0" role="button" aria-pressed="false">
+      <div class="tile-inner">
+        <div class="tile-content">
+          <h2>Tile 1</h2>
+          <p>Topic A</p>
+        </div>
+        <div class="poll" aria-hidden="true">
+          <form class="poll-form">
+            <fieldset>
+              <legend>What's your choice?</legend>
+              <label><input type="radio" name="choice-1" value="yes"> Yes</label>
+              <label><input type="radio" name="choice-1" value="no"> No</label>
+            </fieldset>
+            <button type="submit" class="vote-button">Vote</button>
+            <div class="results" aria-hidden="true">
+              <div class="result yes">Yes: <span class="count">0</span></div>
+              <div class="result no">No: <span class="count">0</span></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Copy similar tiles -->
+    <div class="tile" data-id="2" tabindex="0" role="button" aria-pressed="false">
+      <div class="tile-inner">
+        <div class="tile-content">
+          <h2>Tile 2</h2>
+          <p>Topic B</p>
+        </div>
+        <div class="poll" aria-hidden="true">
+          <form class="poll-form">
+            <fieldset>
+              <legend>What's your choice?</legend>
+              <label><input type="radio" name="choice-2" value="yes"> Yes</label>
+              <label><input type="radio" name="choice-2" value="no"> No</label>
+            </fieldset>
+            <button type="submit" class="vote-button">Vote</button>
+            <div class="results" aria-hidden="true">
+              <div class="result yes">Yes: <span class="count">0</span></div>
+              <div class="result no">No: <span class="count">0</span></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div class="tile" data-id="3" tabindex="0" role="button" aria-pressed="false">
+      <div class="tile-inner">
+        <div class="tile-content">
+          <h2>Tile 3</h2>
+          <p>Topic C</p>
+        </div>
+        <div class="poll" aria-hidden="true">
+          <form class="poll-form">
+            <fieldset>
+              <legend>What's your choice?</legend>
+              <label><input type="radio" name="choice-3" value="yes"> Yes</label>
+              <label><input type="radio" name="choice-3" value="no"> No</label>
+            </fieldset>
+            <button type="submit" class="vote-button">Vote</button>
+            <div class="results" aria-hidden="true">
+              <div class="result yes">Yes: <span class="count">0</span></div>
+              <div class="result no">No: <span class="count">0</span></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div class="tile" data-id="4" tabindex="0" role="button" aria-pressed="false">
+      <div class="tile-inner">
+        <div class="tile-content">
+          <h2>Tile 4</h2>
+          <p>Topic D</p>
+        </div>
+        <div class="poll" aria-hidden="true">
+          <form class="poll-form">
+            <fieldset>
+              <legend>What's your choice?</legend>
+              <label><input type="radio" name="choice-4" value="yes"> Yes</label>
+              <label><input type="radio" name="choice-4" value="no"> No</label>
+            </fieldset>
+            <button type="submit" class="vote-button">Vote</button>
+            <div class="results" aria-hidden="true">
+              <div class="result yes">Yes: <span class="count">0</span></div>
+              <div class="result no">No: <span class="count">0</span></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div class="tile" data-id="5" tabindex="0" role="button" aria-pressed="false">
+      <div class="tile-inner">
+        <div class="tile-content">
+          <h2>Tile 5</h2>
+          <p>Topic E</p>
+        </div>
+        <div class="poll" aria-hidden="true">
+          <form class="poll-form">
+            <fieldset>
+              <legend>What's your choice?</legend>
+              <label><input type="radio" name="choice-5" value="yes"> Yes</label>
+              <label><input type="radio" name="choice-5" value="no"> No</label>
+            </fieldset>
+            <button type="submit" class="vote-button">Vote</button>
+            <div class="results" aria-hidden="true">
+              <div class="result yes">Yes: <span class="count">0</span></div>
+              <div class="result no">No: <span class="count">0</span></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div class="tile" data-id="6" tabindex="0" role="button" aria-pressed="false">
+      <div class="tile-inner">
+        <div class="tile-content">
+          <h2>Tile 6</h2>
+          <p>Topic F</p>
+        </div>
+        <div class="poll" aria-hidden="true">
+          <form class="poll-form">
+            <fieldset>
+              <legend>What's your choice?</legend>
+              <label><input type="radio" name="choice-6" value="yes"> Yes</label>
+              <label><input type="radio" name="choice-6" value="no"> No</label>
+            </fieldset>
+            <button type="submit" class="vote-button">Vote</button>
+            <div class="results" aria-hidden="true">
+              <div class="result yes">Yes: <span class="count">0</span></div>
+              <div class="result no">No: <span class="count">0</span></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div class="tile" data-id="7" tabindex="0" role="button" aria-pressed="false">
+      <div class="tile-inner">
+        <div class="tile-content">
+          <h2>Tile 7</h2>
+          <p>Topic G</p>
+        </div>
+        <div class="poll" aria-hidden="true">
+          <form class="poll-form">
+            <fieldset>
+              <legend>What's your choice?</legend>
+              <label><input type="radio" name="choice-7" value="yes"> Yes</label>
+              <label><input type="radio" name="choice-7" value="no"> No</label>
+            </fieldset>
+            <button type="submit" class="vote-button">Vote</button>
+            <div class="results" aria-hidden="true">
+              <div class="result yes">Yes: <span class="count">0</span></div>
+              <div class="result no">No: <span class="count">0</span></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div class="tile" data-id="8" tabindex="0" role="button" aria-pressed="false">
+      <div class="tile-inner">
+        <div class="tile-content">
+          <h2>Tile 8</h2>
+          <p>Topic H</p>
+        </div>
+        <div class="poll" aria-hidden="true">
+          <form class="poll-form">
+            <fieldset>
+              <legend>What's your choice?</legend>
+              <label><input type="radio" name="choice-8" value="yes"> Yes</label>
+              <label><input type="radio" name="choice-8" value="no"> No</label>
+            </fieldset>
+            <button type="submit" class="vote-button">Vote</button>
+            <div class="results" aria-hidden="true">
+              <div class="result yes">Yes: <span class="count">0</span></div>
+              <div class="result no">No: <span class="count">0</span></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
